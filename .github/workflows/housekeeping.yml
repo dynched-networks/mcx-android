@@ -148,7 +148,7 @@ jobs:
             if [ -n "${delete_key:-}" ]; then
               echo "Ordering check: newest deleted $delete_key is older than oldest kept $keep_key."
             else
-              echo "Ordering check: nothing to delete."
+              echo "Ordering check: no releases to delete."
             fi
             echo
             echo "Deleting $(wc -l < "$work/old-releases.txt" | tr -d ' ') old releases and $(wc -l < "$work/old-tags.txt" | tr -d ' ') old tags."
